@@ -1,0 +1,7 @@
+{"id": 1, "prompt": "  什么是 JSONL？  ", "response": "每行一个 JSON 值。"}
+{"prompt": "缺失回复"}
+{"prompt": "类型错误", "response": 42}
+
+{"prompt": "好", "response": "太短了"}
+{"prompt": "故意漏掉右括号", "response": "坏行"
+{"id": 6, "prompt": "第二条样本", "response": "  已清洗  "}
